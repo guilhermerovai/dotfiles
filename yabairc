@@ -1,0 +1,26 @@
+#!/usr/bin/env sh
+
+# Layout das janelas
+yabai -m config layout bsp
+
+# Espaço entre janelas
+yabai -m config window_gap 10
+yabai -m config top_padding 10
+yabai -m config bottom_padding 10
+yabai -m config left_padding 10
+yabai -m config right_padding 10
+
+# Foco segue o mouse
+yabai -m config focus_follows_mouse autoraise
+
+# Borda nas janelas
+yabai -m config window_border on
+yabai -m config window_border_width 3
+yabai -m config active_window_border_color 0xFFFF8C00
+yabai -m config normal_window_border_color 0xFF3A3A3A
+
+# Redimensionar janela
+shift + alt + ctrl - left  : yabai -m window --resize left:-50:0
+shift + alt + ctrl - right : yabai -m window --resize right:50:0
+shift + alt + ctrl - up    : yabai -m window --resize top:0:-50
+shift + alt + ctrl - down  : yabai -m window --resize bottom:0:50

@@ -1,0 +1,2 @@
+#!/usr/bin/env sh
+borders active_color=0xFFFF00FF inactive_color=0xFF3A3A3A width=10.0
